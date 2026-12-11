@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Screenify+ 2.0.0 Beta — Downloads (Phone · TV · Low-end)</title>
-<meta name="description" content="Screenify+ 2.0.0 beta — now in testing, 100% free, no ads. Enter the downloader code for your device and start watching. Android TV feedback needed!">
+<meta name="description" content="Screenify+ 2.0.0 beta — 6 entertainment servers, rebased Live TV, phone-as-remote. 100% free, no ads, no subscriptions. Download for Phone, TV or low-end devices.">
 <link rel="icon" href="https://screenifyplus.online/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,7 +56,8 @@
   .logo-img{width:26px;height:26px;object-fit:contain}
   .logo-fb{display:none;width:26px;height:26px}
   .brand small{font:600 9.5px var(--mono);letter-spacing:.2em;color:var(--accent);
-               border:1px solid rgba(255,68,56,.35);padding:3px 7px;border-radius:999px}
+               border:1px solid rgba(255,68,56,.35);padding:3px 7px;border-radius:999px;
+               white-space:nowrap}
   nav{display:flex;gap:24px}
   nav a{font:500 11px var(--mono);letter-spacing:.16em;color:var(--muted);
         text-decoration:none;transition:color .2s}
@@ -152,38 +153,8 @@
   .mq-track i{font-style:normal;color:var(--accent)}
   @keyframes mq{to{transform:translateX(-50%)}}
 
-  /* ---------- telegram banner ---------- */
-  .tg-band{border-bottom:1px solid var(--line);
-           background:linear-gradient(120deg,#151011 0%,#1C100E 55%,#150E0D 100%);
-           position:relative;overflow:hidden}
-  .tg-band::before{content:"";position:absolute;inset:0;pointer-events:none;
-    background:radial-gradient(560px 220px at 78% 50%, rgba(255,68,56,.14), transparent 70%)}
-  .tg-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;
-            flex-wrap:wrap;max-width:1140px;margin:0 auto;padding:58px 24px;position:relative;
-            text-decoration:none;color:inherit}
-  .tg-left{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
-  .tg-ic{width:86px;height:86px;border:1px solid rgba(255,68,56,.45);flex:none;
-         display:grid;place-items:center;color:var(--accent);transition:.25s}
-  .tg-ic svg{width:38px;height:38px}
-  .tg-band:hover .tg-ic{background:var(--accent-dim);transform:translateY(-4px)}
-  .tg-h2{font:900 clamp(1.9rem,4.6vw,3.3rem)/1.05 var(--sans);letter-spacing:-.02em;
-         text-transform:uppercase}
-  html[lang="ar"] .tg-h2{text-transform:none;letter-spacing:0}
-  .tg-p{margin-top:8px;color:var(--muted);font-size:15.5px;max-width:46ch}
-  .tg-sub{margin-top:10px;font:700 12px var(--mono);letter-spacing:.16em;color:var(--accent)}
-  .tg-btn{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--accent);
-          color:var(--accent);padding:18px 26px;font:700 14px var(--mono);letter-spacing:.1em;
-          transition:.22s;flex:none;white-space:nowrap}
-  .tg-band:hover .tg-btn{background:var(--accent);color:#150A0A;transform:translateY(-3px);
-          box-shadow:0 14px 34px rgba(255,68,56,.28)}
-  .tg-btn .ic{transition:transform .2s}
-  .tg-band:hover .tg-btn .ic{transform:translate(3px,-3px)}
-  .tg-btn:focus-visible,.tg-inner:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-  @media(max-width:760px){.tg-inner{flex-direction:column;align-items:flex-start;padding:44px 24px}
-                          .tg-btn{width:100%;justify-content:center}}
-
   /* ---------- interactive matrix band ---------- */
-  .matrix-band{border-bottom:1px solid var(--line);
+  .matrix-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
                background:var(--bg3);position:relative;overflow:hidden}
   .matrix-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;
                flex-wrap:wrap;max-width:1240px;margin:0 auto;padding:16px 24px 0;
@@ -239,10 +210,11 @@
   .pm:last-child{border-bottom:0}
   .pm span{font:500 10.5px var(--mono);letter-spacing:.16em;color:var(--muted)}
   .pm b{font:600 12.5px var(--mono);text-align:end;word-break:break-all}
-  .alt-strip{display:flex;align-items:center;gap:10px;border:1px dashed var(--line);
-             background:var(--bg3);padding:11px 14px;margin-bottom:20px;
-             font:600 11.5px var(--mono);color:var(--muted)}
-  .alt-strip .ic{width:14px;height:14px;color:var(--accent);flex:none}
+  .plus-strip{display:flex;align-items:center;gap:11px;border:1px dashed rgba(255,68,56,.5);
+              background:var(--accent-dim);padding:12px 15px;margin-bottom:20px;
+              font:600 12px var(--mono);color:var(--muted)}
+  .plus-strip b{color:var(--accent);font-weight:700;white-space:nowrap}
+  .plus-strip .ic{width:16px;height:16px;color:var(--accent);flex:none}
   .key-block{border:1px solid var(--line);background:var(--bg3);margin-bottom:20px}
   .key-head{display:flex;justify-content:space-between;gap:10px;padding:10px 15px;
             border-bottom:1px solid var(--line);
@@ -273,7 +245,7 @@
   @media(max-width:760px){.q-label{width:100%;border-bottom:1px solid var(--line)}
                           .q-key+.q-key{border-inline-start:0;border-top:1px solid var(--line)}}
 
-  /* ---------- about beta ---------- */
+  /* ---------- what's new ---------- */
   .notes{list-style:none}
   .note{display:grid;grid-template-columns:56px 1fr;gap:22px;padding:30px 0;border-top:1px solid var(--line)}
   .note-ic{width:50px;height:50px;border:1px solid var(--line);background:var(--bg2);
@@ -307,8 +279,43 @@
   .f-brand span{font:600 9.5px var(--mono);letter-spacing:.2em;color:var(--muted)}
   .f-note{margin-top:16px;color:var(--muted);font-size:13.5px;max-width:52ch}
   .f-meta{margin-top:14px;font:600 10.5px var(--mono);letter-spacing:.18em;color:var(--muted)}
-  .f-meta a{color:var(--accent);text-decoration:none}
-  .f-meta a:hover{text-decoration:underline}
+
+  /* ---------- beta alert ---------- */
+  .beta-alert{border-top:1px solid var(--line);
+              background:linear-gradient(180deg,rgba(255,68,56,.10),rgba(255,68,56,.02))}
+  .ba-in{max-width:1140px;margin:0 auto;padding:22px 24px;display:flex;gap:18px;
+         align-items:center;flex-wrap:wrap}
+  .ba-ic{width:44px;height:44px;flex:none;border:1px solid rgba(255,68,56,.4);
+         background:rgba(255,68,56,.12);display:grid;place-items:center;color:var(--accent)}
+  .ba-ic .ic{width:20px;height:20px}
+  .ba-txt{flex:1;min-width:250px}
+  .ba-txt b{display:block;font:800 14.5px var(--sans);letter-spacing:.06em;
+            color:var(--accent);text-transform:uppercase}
+  .ba-txt span{display:block;margin-top:5px;color:var(--muted);font-size:14px;line-height:1.55}
+  .ba-btn{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,68,56,.5);
+          color:var(--accent);padding:12px 16px;font:700 11.5px var(--mono);letter-spacing:.1em;
+          text-decoration:none;transition:.2s;flex:none}
+  .ba-btn:hover{background:var(--accent);border-color:var(--accent);color:#150A0A}
+  @media(max-width:640px){.ba-btn{width:100%;justify-content:center}}
+
+  /* ---------- telegram band ---------- */
+  .tg-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg3)}
+  .tg-in{max-width:1140px;margin:0 auto;padding:36px 24px;display:flex;align-items:center;
+         gap:22px;flex-wrap:wrap}
+  .tg-ic{width:52px;height:52px;flex:none;border:1px solid var(--line);background:var(--bg2);
+         display:grid;place-items:center;color:var(--accent)}
+  .tg-ic .ic{width:24px;height:24px}
+  .tg-txt{flex:1;min-width:240px}
+  .tg-txt b{display:block;font:800 20px var(--sans)}
+  .tg-txt span{display:block;margin-top:6px;color:var(--muted);font-size:14.5px}
+
+  /* ---------- note cta / footer link ---------- */
+  .note-btn{margin-top:16px;padding:12px 17px;font:700 12px var(--mono);letter-spacing:.1em}
+  .f-link{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--text);
+          text-decoration:none;font:600 11px var(--mono);letter-spacing:.14em;
+          border-bottom:1px solid var(--line);padding-bottom:4px;transition:color .2s,border-color .2s}
+  .f-link:hover{color:var(--accent);border-color:var(--accent)}
+  .f-link .ic{width:14px;height:14px;color:var(--accent)}
 
   /* ---------- toast ---------- */
   .toast{position:fixed;left:50%;bottom:28px;z-index:99;display:flex;align-items:center;gap:10px;
@@ -323,7 +330,6 @@
     .rv{transition:none;opacity:1;transform:none}
     .mq-track{animation:none}
     .live i{animation:none}
-    .tg-ic,.tg-btn{transition:none}
     html{scroll-behavior:auto}
   }
 </style>
@@ -333,7 +339,7 @@
 <header>
   <div class="wrap top-in">
     <a class="brand" href="#top">
-      <img class="logo-img" src="https://screenifyplus.online/logo.png" alt="Screenify+ logo"
+      <img class="logo-img" src="https://screenifyplus.online/logo.png" alt="Screenify logo"
            onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
       <svg class="logo-fb" viewBox="0 0 20 20" fill="none"><rect x="1.5" y="1.5" width="17" height="17" stroke="#FF4438" stroke-width="2"/><rect x="6" y="6" width="8" height="8" fill="#FF4438"/></svg>
       SCREENIFY+ <small>2.0.0-BETA</small>
@@ -380,7 +386,7 @@
         <span class="side-btn sb-vol2"></span>
         <div class="screen">
           <img src="https://i.ibb.co/4R8CvQf6/Screenshot-2026-08-09-22-35-12-397-com-multiaccounts-cloneapps.jpg"
-               alt="Screenify+ 2.0.0 beta running on a phone">
+               alt="Screenify 2.0.0 beta running on a phone">
           <span class="punch"></span>
         </div>
       </div>
@@ -402,6 +408,21 @@
       </div>
 
       <p class="fig-cap" data-i18n="fig_cap"></p>
+    </div>
+  </section>
+
+  <!-- ============ BETA ALERT ============ -->
+  <section class="beta-alert" aria-label="Beta notice">
+    <div class="ba-in">
+      <span class="ba-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+      <div class="ba-txt">
+        <b data-i18n="ba_h"></b>
+        <span data-i18n="ba_p"></span>
+      </div>
+      <a class="ba-btn" href="https://t.me/+YMBPtt6N7ztjYjhk" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        <span data-i18n="ba_btn"></span>
+      </a>
     </div>
   </section>
 
@@ -465,26 +486,7 @@
     </div>
   </section>
 
-  <!-- ============ TELEGRAM BANNER ============ -->
-  <section class="tg-band" aria-label="Telegram channel">
-    <a class="tg-inner" href="https://t.me/screenifyplus" target="_blank" rel="noopener">
-      <div class="tg-left">
-        <span class="tg-ic">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
-        </span>
-        <div>
-          <h2 class="tg-h2" data-i18n="tg_h2"></h2>
-          <p class="tg-p" data-i18n="tg_p"></p>
-          <p class="tg-sub" dir="ltr">t.me/screenifyplus</p>
-        </div>
-      </div>
-      <span class="tg-btn"><span data-i18n="tg_btn"></span>
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-      </span>
-    </a>
-  </section>
-
-  <!-- ============ ABOUT THIS BETA ============ -->
+  <!-- ============ WHAT'S NEW ============ -->
   <section id="whatsnew" class="wrap section">
     <div class="sec-head rv">
       <span class="sec-idx">( 02 )</span>
@@ -494,7 +496,16 @@
     <ol class="notes">
 
       <li class="note note-hl rv">
-        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg></span>
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
+        <div>
+          <span class="tag" data-i18n="n0_tag"></span>
+          <h3 data-i18n="n0_h3"></h3>
+          <p data-i18n="n0_p"></p>
+        </div>
+      </li>
+
+      <li class="note rv">
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/></svg></span>
         <div>
           <span class="tag" data-i18n="n1_tag"></span>
           <h3 data-i18n="n1_h3"></h3>
@@ -503,7 +514,7 @@
       </li>
 
       <li class="note rv">
-        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></span>
         <div>
           <span class="tag" data-i18n="n2_tag"></span>
           <h3 data-i18n="n2_h3"></h3>
@@ -512,7 +523,7 @@
       </li>
 
       <li class="note rv">
-        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49M7.76 16.24a6 6 0 0 1 0-8.49M19.07 4.93a10 10 0 0 1 0 14.14M4.93 19.07a10 10 0 0 1 0-14.14"/></svg></span>
         <div>
           <span class="tag" data-i18n="n3_tag"></span>
           <h3 data-i18n="n3_h3"></h3>
@@ -521,11 +532,51 @@
       </li>
 
       <li class="note rv">
-        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C7 17 3 13.5 3 9.5 3 6.5 5.5 4 8.5 4c1.9 0 3.1 1 3.5 1.7C12.4 5 13.6 4 15.5 4 18.5 4 21 6.5 21 9.5c0 4-4 7.5-9 11.5z"/></svg></span>
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
         <div>
           <span class="tag" data-i18n="n4_tag"></span>
           <h3 data-i18n="n4_h3"></h3>
           <p data-i18n="n4_p"></p>
+        </div>
+      </li>
+
+      <li class="note rv">
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+        <div>
+          <span class="tag" data-i18n="n5_tag"></span>
+          <h3 data-i18n="n5_h3"></h3>
+          <p data-i18n="n5_p"></p>
+        </div>
+      </li>
+
+      <li class="note rv">
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M8 16h8"/></svg></span>
+        <div>
+          <span class="tag" data-i18n="n6_tag"></span>
+          <h3 data-i18n="n6_h3"></h3>
+          <p data-i18n="n6_p"></p>
+        </div>
+      </li>
+
+      <li class="note note-hl rv">
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <div>
+          <span class="tag" data-i18n="n7_tag"></span>
+          <h3 data-i18n="n7_h3"></h3>
+          <p data-i18n="n7_p"></p>
+          <a class="btn btn-ghost note-btn" href="https://t.me/+YMBPtt6N7ztjYjhk" target="_blank" rel="noopener">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span data-i18n="n7_btn"></span>
+          </a>
+        </div>
+      </li>
+
+      <li class="note note-hl rv">
+        <span class="note-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+        <div>
+          <span class="tag" data-i18n="n8_tag"></span>
+          <h3 data-i18n="n8_h3"></h3>
+          <p data-i18n="n8_p"></p>
         </div>
       </li>
 
@@ -550,6 +601,21 @@
       </li>
     </ol>
   </section>
+
+  <!-- ============ TELEGRAM ============ -->
+  <section class="tg-band" aria-label="Telegram group">
+    <div class="tg-in">
+      <span class="tg-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
+      <div class="tg-txt">
+        <b data-i18n="tg_h"></b>
+        <span data-i18n="tg_p"></span>
+      </div>
+      <a class="btn btn-solid" href="https://t.me/+YMBPtt6N7ztjYjhk" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        <span data-i18n="tg_btn"></span>
+      </a>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -559,7 +625,11 @@
       SCREENIFY+ <span data-i18n="f_span"></span>
     </div>
     <p class="f-note" data-i18n="f_note"></p>
-    <p class="f-meta"><a href="https://screenifyplus.online" target="_blank" rel="noopener">SCREENIFYPLUS.ONLINE</a> <span class="sl">///</span> <a href="https://t.me/screenifyplus" target="_blank" rel="noopener">TELEGRAM — T.ME/SCREENIFYPLUS</a> <span class="sl">///</span> <span data-i18n="f_meta"></span></p>
+    <a class="f-link" href="https://t.me/+YMBPtt6N7ztjYjhk" target="_blank" rel="noopener">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      <span data-i18n="f_tg"></span>
+    </a>
+    <p class="f-meta" data-i18n="f_meta"></p>
   </div>
 </footer>
 
@@ -569,181 +639,217 @@
 </div>
 
 <script>
-  const TG_LINK = 'https://t.me/screenifyplus';
-  const SITE = 'https://screenifyplus.online';
-
   /* ================= i18n ================= */
   const T = {
     en:{
       title:'Screenify+ 2.0.0 Beta — Downloads (Phone · TV · Low-end)',
-      nav_dl:'DOWNLOADS', nav_new:'ABOUT THE BETA', nav_install:'INSTALL',
+      nav_dl:'DOWNLOADS', nav_new:"WHAT'S NEW", nav_install:'INSTALL',
       live_label:'BETA CHANNEL',
-      eyebrow:'SCREENIFY+ /// BETA CHANNEL /// v2.0.0 UNDER TESTING',
-      h1:'v2.0.0 beta<br><em>is here.</em>',
-      lede:'We\u2019re happy to share our new beta with you! It\u2019s still under testing, so it may contain bugs — and we especially need feedback from <b>Android TV users</b> before the official release. Pick your device, enter the code in the Downloader app, and you\u2019re in.',
-      btn_get:'GET THE APP', btn_new:'ABOUT THIS BETA',
-      meta_line:'3 BUILDS /// 100% FREE /// ANDROID /// CODES BELOW',
-      fig_cap:'FIG.01 — SCREENIFY+ 2.0.0 BETA /// REAL SCREENSHOT',
+      eyebrow:'BETA CHANNEL /// BUILD 2.0.0 /// DROP 09',
+      h1:'Pick your screen.<br><em>Grab the build.</em>',
+      lede:'The next beta is here: <b>6 entertainment servers</b>, a <b>rebased Live TV</b> and <b>your phone as the TV remote</b> — packed into the fresh v2.0.0 build. Three purpose-built APKs below, and it all stays <b>100% free</b> — no ads, no subscriptions.',
+      btn_get:'GET THE APP', btn_new:"WHAT'S NEW IN 2.0.0",
+      meta_line:'V2.0.0 BETA /// PHONE — TV — LOW-END /// FREE — NO ADS — NO SUBS /// CODES BELOW',
+      fig_cap:'FIG.01 — SCREENIFY 2.0.0 BETA /// REAL SCREENSHOT, PHONE BUILD',
       matrix_cap:'FIG.02 — BUILD NUMBER 2.0.0 /// LIVE',
       matrix_hint:'DISTURB IT WITH YOUR CURSOR',
-      chip1:'<b>BETA</b> /// UNDER TESTING',
-      chip2:'<b>FEEDBACK</b> /// ANDROID TV NEEDED',
-      chip3:'<b>OFFICIAL RELEASE</b> /// SOON',
-      chip4:'<b>REPORT ISSUES</b> /// TELEGRAM CHANNEL',
-      chip5:'<b>100% FREE</b> /// NO ADS · NO SUBS',
-      marquee:'SCREENIFY+ 2.0.0 BETA /// NOW IN TESTING /// FEEDBACK NEEDED — ANDROID TV /// 100% FREE — NO ADS /// CODES INSIDE /// JOIN TELEGRAM — T.ME/SCREENIFYPLUS /// ',
+      chip1:'<b>ENTERTAINMENT</b> /// 6 SERVERS',
+      chip2:'<b>LIVE TV</b> /// REBASED',
+      chip3:'<b>REMOTE</b> /// PHONE → TV',
+      chip4:'<b>PROFILES</b> /// INCLUDED',
+      chip5:'<b>SCREENIFY+</b> /// 100% FREE',
+      marquee:'SCREENIFY 2.0.0 BETA /// NOW LIVE /// PHONE — TV — LOW-END /// 6 ENTERTAINMENT SERVERS /// PHONE REMOTE FOR TV /// 100% FREE — NO ADS /// ',
       sec1_h2:'Choose your device', sec1_tip:'TIP — PRESS 1 · 2 · 3 TO SWITCH',
       dn_phone:'Phone', ds_phone:'ANDROID PHONES & TABLETS',
       dn_tv:'TV', ds_tv:'ANDROID TV & BIG SCREENS',
       dn_low:'Low-end devices', ds_low:'OLDER & BUDGET HARDWARE',
       q_label:'QUICK COPY — ALL CODES', q_phone:'PHONE', q_tv:'TV', q_low:'LOW-END',
-      tg_h2:'Join our Telegram channel',
-      tg_p:'Every fix, update and new drop lands here first — and you can report any issues with the beta. Your feedback matters!',
-      tg_btn:'JOIN THE CHANNEL',
-      sec2_h2:'About this beta',
-      n1_tag:'PRIORITY /// ANDROID TV', n1_h3:'We especially need Android TV feedback',
-      n1_p:'Before the official release, Android TV users are our priority testers. If you watch on a TV, your reports are the most valuable thing you can give us right now.',
-      n2_tag:'HEADS-UP /// BETA', n2_h3:'Bugs are expected',
-      n2_p:'This version is still under testing and may contain bugs. If something breaks or looks off, that\u2019s exactly what this phase is for — tell us and we\u2019ll fix it.',
-      n3_tag:'REPORT /// TELEGRAM CHANNEL', n3_h3:'Your feedback matters',
-      n3_p:'Please report any issues on our Telegram channel — crashes, playback problems, UI oddities, anything. Every report goes straight into the final 2.0.0 build, and you get every update the moment it drops.',
-      n4_tag:'FREE /// FOREVER', n4_h3:'100% free. Really.',
-      n4_p:'No subscriptions, no paywalls, no locked features, no ads. Every server, every channel, every tool in the app — open to everyone, for nothing. That\u2019s not a promo, that\u2019s the model.',
+      sec2_h2:"What's new in v2.0.0",
+      n0_tag:'RELEASE /// V2.0.0', n0_h3:'The v2.0.0 beta is live',
+      n0_p:'The next beta drop of Screenify+ is out — fresh builds for Phone, TV and low-end devices, all 100% free. New activation codes come with this build: grab yours in the downloads above, and please keep them inside the test group.',
+      n1_tag:'IN THIS BUILD /// CONTROL', n1_h3:'Your phone is the remote',
+      n1_p:'Phone and TV on the same WiFi? Open Screenify on your phone and control the app on your TV — navigate, type, play, everything. No extra setup, no cables, no more hunting for the D-pad.',
+      n2_tag:'IN THIS BUILD /// SERVERS', n2_h3:'Six entertainment servers',
+      n2_p:'Server 1 is fixed and five more joined the lineup — six in total. More capacity, more content, so you actually find everything you\u2019re looking for.',
+      n3_tag:'IN THIS BUILD /// LIVE TV', n3_h3:'Live TV on a new server base',
+      n3_p:'Live TV runs on a completely new server base. That fixes the channels that refused to show up in certain countries — if your list was empty before, check it again now.',
+      n4_tag:'IN THIS BUILD /// PERFORMANCE', n4_h3:'Way smoother, way less lag',
+      n4_p:'A full performance pass across the whole app. Scrolling, opening, switching — everything responds faster and glides. The difference is noticeable from the first tap.',
+      n5_tag:'IN THIS BUILD /// PROFILES', n5_h3:'Profiles — with names & photos',
+      n5_p:'Everyone gets their own space. Add profiles with a custom name and a photo, so the whole household keeps their stuff separate and exactly where they left it.',
+      n6_tag:'IN THIS BUILD /// INPUT', n6_h3:'Built-in virtual keyboard',
+      n6_p:'Some devices choke on the system keyboard — so we built our own. Typing inside the app is now instant and lag-free, on every device, every time.',
+      n7_tag:'BETA /// FEEDBACK', n7_h3:'Bugs happen in beta — tell us',
+      n7_p:'v2.0.0 is beta software, so rough edges are part of the deal — especially on Android TV, where we need testers the most right now. Anything crashes, loads wrong or looks off? Report it in the discussion group and it lands straight on our desk.',
+      n7_btn:'REPORT AN ISSUE',
+      n8_tag:'FREE /// FOREVER', n8_h3:'100% free — no ads, no subs',
+      n8_p:'The whole app is free. No ads, no subscriptions, no paid version — nothing locked, nothing to unlock. The activation code simply links your device to this beta; it is asked once, on first launch.',
       sec3_h2:'Install in two steps',
-      st1_h3:'Get the Downloader app', st1_p:'Install the Downloader app on your device — from the Play Store on phones, or search \u201CDownloader\u201D on Android TV. It\u2019s free and takes seconds.',
-      st2_h3:'Enter your code', st2_p:'Open Downloader, type the code for your device (listed above) and the download starts automatically. Open the APK, allow the install if Android asks, and start watching. Prefer a file? The APK is attached to the 2.0.0 announcement in our Telegram channel.',
+      st1_h3:'Download your build', st1_p:'Pick Phone, TV or Low-end above and grab the APK from MediaFire. The link opens in a new tab.',
+      st2_h3:'Install & open', st2_p:'Open the downloaded file. If Android asks, allow installs from unknown sources for your browser — you only need to do this once. Then open Screenify and start watching.',
       f_span:'BETA CHANNEL',
-      f_note:'Downloader codes are tied to this 2.0.0 beta — share the page, not just the codes.',
-      f_meta:'v2.0.0-BETA /// 100% FREE',
-      panel_type:'TYPE', panel_type_val:'APK · Android',
-      panel_channel:'CHANNEL', panel_channel_val:'v2.0.0 Beta',
-      panel_delivery:'DELIVERY', panel_delivery_val:'Downloader app',
-      key_head_l:'DOWNLOADER CODE', key_head_r:'ENTER IN THE DOWNLOADER APP',
-      panel_copy:'COPY CODE',
-      panel_tg:'APK FILE IN OUR TELEGRAM CHANNEL',
-      panel_tg_btn:'OPEN TELEGRAM CHANNEL',
-      panel_host:'100% FREE /// NO ADS',
+      f_note:'Activation codes are tied to this v2.0.0 beta — please keep them inside the test group.',
+      f_meta:'BUILD 09 /// v2.0.0-BETA /// SCREENIFYPLUS.ONLINE /// APKs ON MEDIAFIRE',
+      f_tg:'TELEGRAM — BETA DISCUSSION GROUP',
+      tg_h:'Join the beta discussion group',
+      tg_p:'Updates, fix drops and beta talk — everything happens on Telegram.',
+      tg_btn:'OPEN TELEGRAM',
+      ba_h:'BETA BUILD — BUGS ARE EXPECTED',
+      ba_p:'v2.0.0 is beta software: you may hit rough edges. Android TV users — we especially need your feedback right now. Found something broken?',
+      ba_btn:'REPORT IT IN THE DISCUSSION GROUP',
+      panel_file:'FILE', panel_type:'TYPE', panel_type_val:'APK · Android',
+      panel_channel:'CHANNEL', panel_channel_val:'Beta — drop 09',
+      key_head_l:'ACTIVATION CODE', key_head_r:'ASKED ON FIRST LAUNCH',
+      panel_copy:'COPY CODE', panel_dl:'DOWNLOAD FROM MEDIAFIRE',
+      panel_host:'HOSTED ON MEDIAFIRE /// OPENS IN A NEW TAB',
+      panel_plus:'<b>SCREENIFY+</b> is 100% free — no ads, no subscriptions, no paid version. The activation code is simply asked on first launch.',
       dev_phone_tag:'For Android phones & tablets',
-      dev_phone_desc:'The full Screenify+ experience, tuned for touch. Grab the code, open the Downloader app, and you\u2019re casting in minutes.',
+      dev_phone_desc:'The full Screenify experience, tuned for touch. Six entertainment servers, rebased Live TV — and it doubles as a remote for your TV.',
       dev_tv_tag:'For Android TV & big screens',
-      dev_tv_desc:'Built for the big screen — and the build we most need feedback on before the official release. TV testers, this one\u2019s for you.',
+      dev_tv_desc:'Built for the ten-foot view. Now controllable straight from your phone over the same WiFi, and steadier than ever through long sessions.',
       dev_low_tag:'For older & budget hardware',
-      dev_low_desc:'A featherweight build that strips out every non-essential process, so modest hardware still runs smooth.',
-      toast_copied:'Downloader code copied — ', toast_fail:"Couldn't copy — code: "
+      dev_low_desc:'A featherweight build that strips out every non-essential process — and with the built-in virtual keyboard, typing no longer lags.',
+      toast_copied:'Activation code copied — ', toast_fail:"Couldn't copy — code: "
     },
     fr:{
       title:'Screenify+ 2.0.0 Bêta — Téléchargements (Téléphone · TV · Bas de gamme)',
-      nav_dl:'TÉLÉCHARGEMENTS', nav_new:'LA BÊTA', nav_install:'INSTALLATION',
+      nav_dl:'TÉLÉCHARGEMENTS', nav_new:'NOUVEAUTÉS', nav_install:'INSTALLATION',
       live_label:'CANAL BETA',
-      eyebrow:'SCREENIFY+ /// CANAL BETA /// v2.0.0 EN TEST',
-      h1:'La bêta 2.0.0<br><em>est là.</em>',
-      lede:'On est ravis de partager cette nouvelle bêta ! Elle est encore en test et peut contenir des bugs — et on a surtout besoin des retours des <b>utilisateurs Android TV</b> avant la sortie officielle. Choisis ton appareil, entre le code dans l\u2019app Downloader, et c\u2019est parti.',
-      btn_get:"OBTENIR L'APP", btn_new:'À PROPOS DE LA BÊTA',
-      meta_line:'3 BUILDS /// 100% GRATUIT /// ANDROID /// CODES CI-DESSOUS',
-      fig_cap:'FIG.01 — SCREENIFY+ 2.0.0 BETA /// CAPTURE RÉELLE',
+      eyebrow:'CANAL BETA /// BUILD 2.0.0 /// SORTIE 09',
+      h1:'Choisis ton écran.<br><em>Récupère ta version.</em>',
+      lede:'La prochaine bêta est là : <b>6 serveurs de divertissement</b>, une <b>TV Live refondue</b> et <b>ton téléphone comme télécommande</b> — le tout dans le tout nouveau build v2.0.0. Trois APK ci-dessous, et tout reste <b>100% gratuit</b> — sans pubs, sans abonnements.',
+      btn_get:"OBTENIR L'APP", btn_new:'NOUVEAUTÉS 2.0.0',
+      meta_line:'BÊTA 2.0.0 /// TÉLÉPHONE — TV — BAS DE GAMME /// GRATUIT — SANS PUBS — SANS ABOS /// CODES CI-DESSOUS',
+      fig_cap:'FIG.01 — SCREENIFY 2.0.0 BETA /// CAPTURE RÉELLE, VERSION TÉLÉPHONE',
       matrix_cap:'FIG.02 — NUMÉRO DE BUILD 2.0.0 /// EN DIRECT',
       matrix_hint:'AGITEZ-LE AVEC VOTRE CURSEUR',
-      chip1:'<b>BÊTA</b> /// EN TEST',
-      chip2:'<b>RETOURS</b> /// ANDROID TV PRIORITÉ',
-      chip3:'<b>SORTIE OFFICIELLE</b> /// BIENTÔT',
-      chip4:'<b>SIGNALER</b> /// CANAL TELEGRAM',
-      chip5:'<b>100% GRATUIT</b> /// SANS PUB · SANS ABOS',
-      marquee:'SCREENIFY+ 2.0.0 BETA /// EN TEST /// RETOURS ANDROID TV RECHERCHÉS /// 100% GRATUIT — SANS PUB /// CODES ICI /// REJOIGNEZ TELEGRAM — T.ME/SCREENIFYPLUS /// ',
+      chip1:'<b>DIVERTISSEMENT</b> /// 6 SERVEURS',
+      chip2:'<b>TV LIVE</b> /// REFONDUE',
+      chip3:'<b>TÉLÉCOMMANDE</b> /// TÉLÉ → TV',
+      chip4:'<b>PROFILS</b> /// INCLUS',
+      chip5:'<b>SCREENIFY+</b> /// 100% GRATUIT',
+      marquee:'SCREENIFY 2.0.0 BETA /// DISPONIBLE /// TÉLÉPHONE — TV — BAS DE GAMME /// 6 SERVEURS DE DIVERTISSEMENT /// TÉLÉCOMMANDE DEPUIS LE TÉLÉPHONE /// 100% GRATUIT — SANS PUBS /// ',
       sec1_h2:'Choisis ton appareil', sec1_tip:'ASTUCE — APPUYEZ SUR 1 · 2 · 3',
       dn_phone:'Téléphone', ds_phone:'TÉLÉPHONES & TABLETTES ANDROID',
       dn_tv:'TV', ds_tv:'ANDROID TV & GRANDS ÉCRANS',
       dn_low:'Appareils bas de gamme', ds_low:'MATÉRIEL ANCIEN & ABORDABLE',
       q_label:'COPIE RAPIDE — TOUS LES CODES', q_phone:'TÉLÉPHONE', q_tv:'TV', q_low:'BAS DE GAMME',
-      tg_h2:'Rejoignez notre Telegram',
-      tg_p:'Chaque correctif, mise à jour et nouvelle version arrive ici en premier — et vous pouvez signaler vos bugs. Vos retours comptent !',
-      tg_btn:'REJOINDRE LE CANAL',
-      sec2_h2:'À propos de cette bêta',
-      n1_tag:'PRIORITÉ /// ANDROID TV', n1_h3:'On a surtout besoin des retours Android TV',
-      n1_p:'Avant la sortie officielle, les utilisateurs Android TV sont nos testeurs prioritaires. Si tu regardes sur une TV, tes remontées sont la chose la plus précieuse en ce moment.',
-      n2_tag:'À SAVOIR /// BÊTA', n2_h3:'Des bugs sont à prévoir',
-      n2_p:'Cette version est encore en test et peut contenir des bugs. Si quelque chose casse ou semble bizarre, c\u2019est exactement le but de cette phase — dis-le nous et on corrige.',
-      n3_tag:'SIGNALER /// CANAL TELEGRAM', n3_h3:'Vos retours comptent',
-      n3_p:'Signalez tout problème sur notre canal Telegram — crashes, lecture, interface, tout. Chaque signalement alimente la version finale 2.0.0, et vous recevez chaque mise à jour dès sa sortie.',
-      n4_tag:'GRATUIT /// POUR TOUJOURS', n4_h3:'100% gratuit. Vraiment.',
-      n4_p:'Aucun abonnement, aucun paywall, aucune fonctionnalité verrouillée, aucune pub. Chaque serveur, chaque chaîne, chaque outil de l\u2019app — ouvert à tous, gratuitement. C\u2019est pas une promo, c\u2019est le modèle.',
+      sec2_h2:'Nouveautés de la v2.0.0',
+      n0_tag:'SORTIE /// V2.0.0', n0_h3:'La bêta v2.0.0 est en ligne',
+      n0_p:'Le prochain drop bêta de Screenify+ est sorti — des builds tout neufs pour Téléphone, TV et bas de gamme, tous 100% gratuits. De nouveaux codes d\u2019activation accompagnent ce build : récupère les tiens dans les téléchargements ci-dessus, et garde-les dans le groupe de test.',
+      n1_tag:'DANS CE BUILD /// CONTRÔLE', n1_h3:'Ton téléphone est la télécommande',
+      n1_p:'Téléphone et TV sur le même WiFi ? Ouvre Screenify sur ton téléphone et contrôle l\u2019app sur ta TV — navigue, tape, lance la lecture, tout. Aucun réglage, aucun câble, fini le D-pad.',
+      n2_tag:'DANS CE BUILD /// SERVEURS', n2_h3:'Six serveurs de divertissement',
+      n2_p:'Le serveur 1 est réparé et cinq autres ont rejoint la flotte — six au total. Plus de capacité, plus de contenu : tu trouves vraiment tout.',
+      n3_tag:'DANS CE BUILD /// TV LIVE', n3_h3:'TV Live sur une nouvelle base de serveurs',
+      n3_p:'La TV Live tourne sur une toute nouvelle base de serveurs. Cela corrige les chaînes qui n\u2019apparaissaient pas dans certains pays — si ta liste était vide, revérifie maintenant.',
+      n4_tag:'DANS CE BUILD /// PERFORMANCE', n4_h3:'Bien plus fluide, bien moins de lag',
+      n4_p:'Un gros passage optimisation sur toute l\u2019app. Défiler, ouvrir, changer — tout répond plus vite et glisse. La différence se sent dès le premier toucher.',
+      n5_tag:'DANS CE BUILD /// PROFILS', n5_h3:'Profils — avec noms & photos',
+      n5_p:'Chacun son espace. Créez des profils avec nom et photo personnalisés, pour que toute la maison garde ses affaires séparées et à leur place.',
+      n6_tag:'DANS CE BUILD /// SAISIE', n6_h3:'Clavier virtuel intégré',
+      n6_p:'Certains appareils étouffent le clavier système — du coup on a fabriqué le nôtre. Taper dans l\u2019app est désormais instantané, sur tous les appareils, à chaque fois.',
+      n7_tag:'BÊTA /// RETOURS', n7_h3:'Les bugs font partie de la bêta — dis-le-nous',
+      n7_p:'La v2.0.0 est une bêta : des aspérités font partie du jeu — surtout sur Android TV, où on a le plus besoin de testeurs en ce moment. Un crash, un chargement bizarre, un affichage décalé ? Signale-le dans le groupe de discussion et ça arrive directement sur notre bureau.',
+      n7_btn:'SIGNALER UN PROBLÈME',
+      n8_tag:'GRATUIT /// POUR TOUJOURS', n8_h3:'100% gratuit — sans pubs, sans abos',
+      n8_p:'Toute l\u2019app est gratuite. Pas de pubs, pas d\u2019abonnements, pas de version payante — rien de verrouillé, rien à débloquer. Le code d\u2019activation lie simplement ton appareil à cette bêta ; il est demandé une seule fois, au premier lancement.',
       sec3_h2:'Installer en deux étapes',
-      st1_h3:'Récupère l\u2019app Downloader', st1_p:'Installe l\u2019app Downloader sur ton appareil — depuis le Play Store sur téléphone, ou cherche \u201CDownloader\u201D sur Android TV. C\u2019est gratuit et rapide.',
-      st2_h3:'Entre ton code', st2_p:'Ouvre Downloader, tape le code de ton appareil (ci-dessus) et le téléchargement démarre tout seul. Ouvre l\u2019APK, autorise l\u2019installation si Android le demande, et regarde. Tu préfères un fichier ? L\u2019APK est en pièce jointe de l\u2019annonce 2.0.0 sur notre canal Telegram.',
+      st1_h3:'Télécharge ta version', st1_p:'Choisis Téléphone, TV ou Bas de gamme ci-dessus et récupère l\u2019APK sur MediaFire. Le lien s\u2019ouvre dans un nouvel onglet.',
+      st2_h3:'Installe & ouvre', st2_p:'Ouvre le fichier téléchargé. Si Android le demande, autorise l\u2019installation depuis des sources inconnues pour ton navigateur — une seule fois. Puis ouvre Screenify et regarde.',
       f_span:'CANAL BETA',
-      f_note:'Les codes downloader sont liés à cette bêta 2.0.0 — partagez la page, pas seulement les codes.',
-      f_meta:'v2.0.0-BETA /// 100% GRATUIT',
-      panel_type:'TYPE', panel_type_val:'APK · Android',
-      panel_channel:'CANAL', panel_channel_val:'v2.0.0 Bêta',
-      panel_delivery:'LIVRAISON', panel_delivery_val:'App Downloader',
-      key_head_l:'CODE DOWNLOADER', key_head_r:'À SAISIR DANS L\u2019APP DOWNLOADER',
-      panel_copy:'COPIER LE CODE',
-      panel_tg:'FICHIER APK SUR NOTRE CANAL TELEGRAM',
-      panel_tg_btn:'OUVRIR LE CANAL',
-      panel_host:'100% GRATUIT /// SANS PUB',
+      f_note:'Les codes d\u2019activation sont liés à cette bêta v2.0.0 — merci de les garder dans le groupe de test.',
+      f_meta:'BUILD 09 /// v2.0.0-BÊTA /// SCREENIFYPLUS.ONLINE /// APKs SUR MEDIAFIRE',
+      f_tg:'TELEGRAM — GROUPE DE DISCUSSION BETA',
+      tg_h:'Rejoins le groupe de discussion bêta',
+      tg_p:'Actus, nouveaux correctifs et discussions bêta — tout se passe sur Telegram.',
+      tg_btn:'OUVRIR TELEGRAM',
+      ba_h:'BUILD BÊTA — DES BUGS PEUVENT ARRIVER',
+      ba_p:'La v2.0.0 est un logiciel bêta : des bugs peuvent survenir. Utilisateurs d\u2019Android TV — vos retours nous sont spécialement précieux en ce moment. Un truc cassé ?',
+      ba_btn:'SIGNALE-LE DANS LE GROUPE',
+      panel_file:'FICHIER', panel_type:'TYPE', panel_type_val:'APK · Android',
+      panel_channel:'CANAL', panel_channel_val:'Bêta — sortie 09',
+      key_head_l:'CODE D\u2019ACTIVATION', key_head_r:'DEMANDÉ AU 1ER LANCEMENT',
+      panel_copy:'COPIER LE CODE', panel_dl:'TÉLÉCHARGER SUR MEDIAFIRE',
+      panel_host:'HÉBERGÉ SUR MEDIAFIRE /// S\u2019OUVRE DANS UN NOUVEL ONGLET',
+      panel_plus:'<b>SCREENIFY+</b> est 100% gratuit — pas de pubs, pas d\u2019abonnements, pas de version payante. Le code d\u2019activation est simplement demandé au premier lancement.',
       dev_phone_tag:'Pour téléphones & tablettes Android',
-      dev_phone_desc:'L\u2019expérience Screenify+ complète, pensée pour le tactile. Récupère le code, ouvre l\u2019app Downloader, et c\u2019est parti en quelques minutes.',
+      dev_phone_desc:'L\u2019expérience Screenify complète, pensée pour le tactile. Six serveurs de divertissement, TV Live refondue — et il sert aussi de télécommande pour ta TV.',
       dev_tv_tag:'Pour Android TV & grands écrans',
-      dev_tv_desc:'Pensé pour le grand écran — et le build sur lequel on a le plus besoin de retours avant la sortie officielle. Testeurs TV, celui-ci est pour vous.',
+      dev_tv_desc:'Pensé pour le canapé. Maintenant contrôlable directement depuis ton téléphone en WiFi, et plus stable que jamais sur les longues séances.',
       dev_low_tag:'Pour matériels anciens & abordables',
-      dev_low_desc:'Une version ultra-légère qui retire tout le superflu, pour que le matériel modeste tourne bien.',
-      toast_copied:'Code downloader copié — ', toast_fail:'Copie impossible — code : '
+      dev_low_desc:'Une version ultra-légère qui retire tout le superflu — et grâce au clavier virtuel intégré, la saisie ne rame plus.',
+      toast_copied:'Code copié — ', toast_fail:'Copie impossible — code : '
     },
     ar:{
       title:'Screenify+ 2.0.0 بيتا — التحميلات (جوال · تلفاز · أجهزة ضعيفة)',
-      nav_dl:'التحميلات', nav_new:'عن النسخة', nav_install:'التثبيت',
+      nav_dl:'التحميلات', nav_new:'ما الجديد', nav_install:'التثبيت',
       live_label:'القناة التجريبية',
-      eyebrow:'SCREENIFY+ /// القناة التجريبية /// v2.0.0 قيد الاختبار',
-      h1:'نسخة 2.0.0 التجريبية<br><em>وصلت.</em>',
-      lede:'يسعدنا أن نشارككم النسخة التجريبية الجديدة! لا يزال الإصدار قيد الاختبار وقد يحتوي على بعض الأخطاء، ونحتاج خصوصاً إلى آراء <b>مستخدمي Android TV</b> قبل الإصدار الرسمي. اختر جهازك، أدخل الكود في تطبيق Downloader، وانتهى الأمر.',
-      btn_get:'حمّل التطبيق', btn_new:'عن هذه النسخة',
-      meta_line:'3 نسخ /// مجاني 100% /// أندرويد /// الأكواد بالأسفل',
-      fig_cap:'شكل.01 — SCREENIFY+ 2.0.0 BETA /// لقطة شاشة حقيقية',
+      eyebrow:'القناة التجريبية /// الإصدار 2.0.0 /// دروب 09',
+      h1:'اختر شاشتك.<br><em>وحمّل نسختك.</em>',
+      lede:'النسخة التجريبية الجديدة وصلت: <b>6 سيرفرات للترفيه</b>، و<b>بث مباشر بأُسرة جديدة</b>، و<b>جوالك ريموت للتلفاز</b> — كلها في إصدار 2.0.0 الجديد. ثلاث نسخ APK بالأسفل، وكل شيء يبقى <b>مجاني 100%</b> — بدون إعلانات وبدون اشتراكات.',
+      btn_get:'حمّل التطبيق', btn_new:'ما الجديد في 2.0.0',
+      meta_line:'بيتا 2.0.0 /// جوال — تلفاز — أجهزة ضعيفة /// مجاني — بدون إعلانات — بدون اشتراكات /// الأكواد بالأسفل',
+      fig_cap:'شكل.01 — SCREENIFY 2.0.0 BETA /// لقطة شاشة حقيقية، نسخة الجوال',
       matrix_cap:'شكل.02 — رقم الإصدار 2.0.0 /// مباشر',
       matrix_hint:'حرّكها بمؤشر الفأرة',
-      chip1:'<b>نسخة تجريبية</b> /// قيد الاختبار',
-      chip2:'<b>آرائكم</b> /// نحتاج مستخدمي التلفاز',
-      chip3:'<b>الإصدار الرسمي</b> /// قريباً',
-      chip4:'<b>الإبلاغ</b> /// قناة تيليجرام',
-      chip5:'<b>مجاني 100%</b> /// بدون إعلانات · بدون اشتراكات',
-      marquee:'SCREENIFY+ 2.0.0 BETA /// قيد الاختبار الآن /// نحتاج آراء مستخدمي التلفاز /// مجاني 100% — بدون إعلانات /// الأكواد بالداخل /// انضم لتيليجرام — T.ME/SCREENIFYPLUS /// ',
+      chip1:'<b>الترفيه</b> /// 6 سيرفرات',
+      chip2:'<b>البث المباشر</b> /// أساس جديد',
+      chip3:'<b>ريموت</b> /// جوالك يتحكم بالتلفاز',
+      chip4:'<b>الملفات الشخصية</b> /// متوفرة',
+      chip5:'<b>SCREENIFY+</b> /// مجاني 100%',
+      marquee:'SCREENIFY 2.0.0 BETA /// متاح الآن /// جوال — تلفاز — أجهزة ضعيفة /// 6 سيرفرات ترفيه /// جوالك ريموت للتلفاز /// مجاني 100% — بدون إعلانات /// ',
       sec1_h2:'اختر جهازك', sec1_tip:'نصيحة — اضغط 1 · 2 · 3 للتبديل',
       dn_phone:'جوال', ds_phone:'هواتف وتابلت أندرويد',
       dn_tv:'تلفاز', ds_tv:'أندرويد تي في والشاشات الكبيرة',
       dn_low:'الأجهزة الضعيفة', ds_low:'أجهزة قديمة ومحدودة الإمكانيات',
       q_label:'نسخ سريع — كل الأكواد', q_phone:'جوال', q_tv:'تلفاز', q_low:'أجهزة ضعيفة',
-      tg_h2:'انضم لتيليجرام',
-      tg_p:'كل إصلاح وتحديث وإصدار جديد يوصل هنا أولاً — وتقدر تبلغ عن أي مشكلة. ملاحظاتكم تهمنا!',
-      tg_btn:'انضم للقناة',
-      sec2_h2:'عن هذه النسخة',
-      n1_tag:'الأولوية /// أندرويد تي في', n1_h3:'نحتاج خصوصاً آراء مستخدمي Android TV',
-      n1_p:'قبل الإصدار الرسمي، مستخدمو أندرويد تي في هم مختبرونا الأولوية. إذا كنت تشاهد على التلفاز، تقاريرك هي أثمن ما تقدمه لنا الآن.',
-      n2_tag:'للمعلومية /// نسخة تجريبية', n2_h3:'الأخطاء متوقعة',
-      n2_p:'لا يزال الإصدار قيد الاختبار وقد يحتوي على بعض الأخطاء. إذا واجهت مشكلة، فهذا بالضبط سبب هذه المرحلة — أخبرنا وسنصلحها.',
-      n3_tag:'الإبلاغ /// قناة تيليجرام', n3_h3:'ملاحظاتكم تهمنا',
-      n3_p:'يرجى الإبلاغ عن أي مشاكل على قناة تيليجرام — انهيارات، مشاكل تشغيل، ملاحظات على الواجهة، أي شيء. كل بلاغ يدخل مباشرة في الإصدار الرسمي 2.0.0، وستوصل كل التحديثات لحظة نزولها.',
-      n4_tag:'مجاني /// للأبد', n4_h3:'مجاني 100%. بجد.',
-      n4_p:'بدون اشتراكات، بدون حواجز دفع، بدون ميزات مقفلة، وبدون إعلانات. كل سيرفر، كل قناة، كل أداة في التطبيق — متاحة للجميع ومجانًا. هذي مش عرض مؤقت، هذي فلسفتنا.',
+      sec2_h2:'ما الجديد في 2.0.0',
+      n0_tag:'الإصدار /// 2.0.0', n0_h3:'نسخة 2.0.0 التجريبية متاحة الآن',
+      n0_p:'دروب البيتا الجديد من Screenify+ وصل — نسخ جديدة للجوال والتلفاز والأجهزة الضعيفة، كلها مجانية 100%. أكواد تفعيل جديدة صاحبت هذا الإصدار: خذ كودك من قسم التحميل بالأعلى، وأبقه داخل مجموعة التجربة.',
+      n1_tag:'داخل هذا الإصدار /// تحكم', n1_h3:'جوالك هو الريموت',
+      n1_p:'الجوال والتلفاز على نفس الواي فاي؟ افتح Screenify على جوالك وتحكم بتطبيق التلفاز — تنقّل، اكتب، شغّل، كل شيء. بدون إعدادات أو أسلاك، ووداعًا لعناء الريموت العادي.',
+      n2_tag:'داخل هذا الإصدار /// سيرفرات', n2_h3:'ستة سيرفرات ترفيه',
+      n2_p:'السيرفر الأول اتصلح وانضمّ له خمسة سيرفرات — ستة بالمجموع. سعة أكبر ومحتوى أكثر، بتلقى كل شي بتدور عليه.',
+      n3_tag:'داخل هذا الإصدار /// بث مباشر', n3_h3:'البث المباشر على أساس سيرفرات جديد',
+      n3_p:'البث المباشر يشتغل الآن على قاعدة سيرفرات جديدة بالكامل. هذا يحل مشكلة القنوات التي ما كانت تظهر في بعض الدول — إذا كانت قائمتك فاضية قبل، جرّبها الآن.',
+      n4_tag:'داخل هذا الإصدار /// أداء', n4_h3:'أسلس بكثير وبدون تهنيج',
+      n4_p:'تحسين شامل للأداء في كل التطبيق. التمرير والفتح والتنقل — كل شيء أسرع وأنعم. الفرق محسوس من أول لمسة.',
+      n5_tag:'داخل هذا الإصدار /// ملفات شخصية', n5_h3:'ملفات شخصية — بالاسم والصورة',
+      n5_p:'كل واحد له مساحته. أضف ملفات شخصية باسم وصورة مخصصة، عشان كل العيلة يبقى كل واحد بأشيائه ومكانها.',
+      n6_tag:'داخل هذا الإصدار /// إدخال', n6_h3:'كيبورد افتراضي مدمج',
+      n6_p:'بعض الأجهزة بتعلق مع كيبورد النظام — فبنينا كيبورد خاص فينا. الكتابة داخل التطبيق صارت فورية، على كل جهاز وبدون تأخير.',
+      n7_tag:'بيتا /// ملاحظات', n7_h3:'الأخطاء جزء من التجربة — أخبرنا',
+      n7_p:'الإصدار 2.0.0 تجريبي، فالأخطاء جزء طبيعي من التجربة — خصوصًا على أندرويد تي في، حيث نحتاج المختبرين أكثر من أي وقت. شيء يهنج، يحمّل غلط أو يظهر بشكل غريب؟ أبلغ عنه في مجموعة النقاش وبيلصلنا مباشرة.',
+      n7_btn:'أبلغ عن مشكلة',
+      n8_tag:'مجاني /// للأبد', n8_h3:'مجاني 100% — بدون إعلانات وبدون اشتراكات',
+      n8_p:'التطبيق كله مجاني. بدون إعلانات، بدون اشتراكات، بدون نسخة مدفوعة — لا شيء مقفول ولا شيء يحتاج فك. كود التفعيل بس يربط جهازك بهذه النسخة التجريبية؛ يُطلب مرة وحدة عند أول تشغيل.',
       sec3_h2:'التثبيت في خطوتين',
-      st1_h3:'حمّل تطبيق Downloader', st1_p:'ثبّت تطبيق Downloader على جهازك — من بلاي ستور على الجوال، أو ابحث عن \u201CDownloader\u201D على أندرويد تي في. مجاني وسريع.',
-      st2_h3:'أدخل الكود', st2_p:'افتح Downloader، واكتب كود جهازك (الموجود بالأعلى) وسيبدأ التحميل تلقائياً. افتح ملف APK، واسمح بالتثبيت إذا سأل أندرويد، وابدأ المشاهدة. تفضّل الملف؟ الـ APK مرفق مع إعلان 2.0.0 على قناة تيليجرام.',
+      st1_h3:'حمّل نسختك', st1_p:'اختر جوال أو تلفاز أو أجهزة ضعيفة بالأعلى وحمّل ملف APK من ميديا فاير. الرابط يفتح في تبويب جديد.',
+      st2_h3:'ثبّت وافتح', st2_p:'افتح الملف الذي حمّلته. إذا سأل أندرويد، اسمح بالتثبيت من مصادر غير معروفة لمتصفحك — مرة واحدة فقط. ثم افتح Screenify وابدأ المشاهدة.',
       f_span:'القناة التجريبية',
-      f_note:'أكواد التحميل مخصصة لإصدار 2.0.0 التجريبي — شارك الصفحة، وليس الأكواد فقط.',
-      f_meta:'v2.0.0-BETA /// مجاني 100%',
-      panel_type:'النوع', panel_type_val:'APK · أندرويد',
-      panel_channel:'القناة', panel_channel_val:'v2.0.0 بيتا',
-      panel_delivery:'التوصيل', panel_delivery_val:'تطبيق Downloader',
-      key_head_l:'كود التحميل', key_head_r:'يُدخل في تطبيق Downloader',
-      panel_copy:'انسخ الكود',
-      panel_tg:'ملف APK على قناة تيليجرام',
-      panel_tg_btn:'افتح القناة',
-      panel_host:'مجاني 100% /// بدون إعلانات',
+      f_note:'أكواد التفعيل مخصصة لإصدار 2.0.0 التجريبي — يرجى إبقاؤها داخل مجموعة التجربة.',
+      f_meta:'BUILD 09 /// v2.0.0-BETA /// SCREENIFYPLUS.ONLINE /// ملفات APK على ميديا فاير',
+      f_tg:'تيليجرام — مجموعة النقاش التجريبية',
+      tg_h:'انضم إلى مجموعة النقاش للنسخة التجريبية',
+      tg_p:'التحديثات والإصلاحات ونقاشات البيتا — كل شيء يجري على تيليجرام.',
+      tg_btn:'افتح تيليجرام',
+      ba_h:'نسخة تجريبية — الأخطاء متوقعة',
+      ba_p:'الإصدار 2.0.0 برمجية تجريبية: قد تواجه أخطاء. مستخدمو أندرويد تي في — نحتاج ملاحظاتكم بشكل خاص في هذه الفترة. واجهت شيء معطل؟',
+      ba_btn:'أبلغ عنه في مجموعة النقاش',
+      panel_file:'ملف', panel_type:'النوع', panel_type_val:'APK · أندرويد',
+      panel_channel:'القناة', panel_channel_val:'بيتا — دروب 09',
+      key_head_l:'كود التفعيل', key_head_r:'يُطلب عند أول تشغيل',
+      panel_copy:'انسخ الكود', panel_dl:'تحميل من ميديا فاير',
+      panel_host:'مستضاف على ميديا فاير /// يفتح في تبويب جديد',
+      panel_plus:'<b>SCREENIFY+</b> مجاني 100% — بدون إعلانات، بدون اشتراكات، بدون نسخة مدفوعة. كود التفعيل يُطلب فقط عند أول تشغيل.',
       dev_phone_tag:'للهواتف والتابلت أندرويد',
-      dev_phone_desc:'تجربة Screenify+ الكاملة المصممة للمس. خذ الكود، افتح تطبيق Downloader، وستشتغل خلال دقائق.',
+      dev_phone_desc:'تجربة Screenify الكاملة المصممة للمس. ستة سيرفرات ترفيه، وبث مباشر بأُسرة جديدة — ويشتغل ريموت لتلفازك كمان.',
       dev_tv_tag:'لأندرويد تي في والشاشات الكبيرة',
-      dev_tv_desc:'مصمم للشاشات الكبيرة — والنسخة التي نحتاج آراءها أكثر قبل الإصدار الرسمي. مختبرو التلفاز، هذه لكم.',
+      dev_tv_desc:'مصمم للشاشات الكبيرة. صار يتحكم فيه جوالك مباشرة عبر نفس الواي فاي، وأثبت من أي وقت في الجلسات الطويلة.',
       dev_low_tag:'للأجهزة القديمة ومحدودة الإمكانيات',
-      dev_low_desc:'نسخة خفيفة جدًا تحذف كل ما هو غير ضروري، لتشتغل بسلاسة على الأجهزة المتواضعة.',
-      toast_copied:'تم نسخ كود التحميل — ', toast_fail:'تعذّر النسخ — الكود: '
+      dev_low_desc:'نسخة خفيفة جدًا تحذف كل ما هو غير ضروري — ومع الكيبورد الافتراضي المدمج، الكتابة ما عادت تتأخر.',
+      toast_copied:'تم نسخ الكود — ', toast_fail:'تعذّر النسخ — الكود: '
     }
   };
 
@@ -756,13 +862,18 @@
     tv:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>',
     cpu:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>',
     copy:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
-    out:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>'
+    download:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
+    out:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>',
+    plus:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/></svg>'
   };
 
   const DEVICES = {
-    phone:{ icon:'phone', key:'8121372' },
-    tv:{ icon:'tv', key:'7089826' },
-    low:{ icon:'cpu', key:'5425458' }
+    phone:{ icon:'phone', file:'screenifyPHONE2beta.apk', key:'8121372',
+      url:'https://www.mediafire.com/file/rbf7280wqvaf2w1/screenifyPHONE2beta.apk/file' },
+    tv:{ icon:'tv', file:'screenifyTV2beta.apk', key:'7089826',
+      url:'https://www.mediafire.com/file/wi2asyozz8sh1b5/screenifyTV2beta.apk/file' },
+    low:{ icon:'cpu', file:'screenifyLOW2beta.apk', key:'5425458',
+      url:'https://www.mediafire.com/file/tlrc8z7njigd1t9/screenifyLOW2beta.apk/file' }
   };
   const NAMES = { phone:'dn_phone', tv:'dn_tv', low:'dn_low' };
   const ORDER = ['phone','tv','low'];
@@ -826,10 +937,11 @@
       </div>
       <p class="p-desc">${t['dev_'+id+'_desc']}</p>
       <div class="p-meta">
+        <div class="pm"><span>${t.panel_file}</span><b>${d.file}</b></div>
         <div class="pm"><span>${t.panel_type}</span><b>${t.panel_type_val}</b></div>
         <div class="pm"><span>${t.panel_channel}</span><b>${t.panel_channel_val}</b></div>
-        <div class="pm"><span>${t.panel_delivery}</span><b>${t.panel_delivery_val}</b></div>
       </div>
+      <div class="plus-strip">${ICONS.plus}<span>${fmt(t.panel_plus)}</span></div>
       <div class="key-block">
         <div class="key-head"><span>${t.key_head_l}</span><span>${t.key_head_r}</span></div>
         <div class="key-row">
@@ -837,12 +949,8 @@
           <button class="copy-btn">${ICONS.copy} ${t.panel_copy}</button>
         </div>
       </div>
-      <div class="alt-strip">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
-        <span>${fmt(t.panel_tg)}</span>
-      </div>
-      <a class="btn btn-ghost btn-big" href="${TG_LINK}" target="_blank" rel="noopener">
-        ${t.panel_tg_btn} ${ICONS.out}
+      <a class="btn btn-solid btn-big" href="${d.url}" target="_blank" rel="noopener">
+        ${ICONS.download} ${t.panel_dl} ${ICONS.out}
       </a>
       <p class="p-host">${fmt(t.panel_host)}</p>`;
     panel.classList.remove('in'); void panel.offsetWidth; panel.classList.add('in');
@@ -914,8 +1022,10 @@
     const ctx = cv.getContext('2d');
     const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const FONT = {
-      '2':[".###.","#...#","....#","..##.",".#...","#....","#####"],
+      '1':["..#..",".##..","..#..","..#..","..#..","..#..",".###."],
+      '2':[".###.","#...#","....#","...#.","..#..",".#...","#####"],
       '.':[".....",".....",".....",".....",".....",".##..",".##.."],
+      '8':[".###.","#...#","#...#",".###.","#...#","#...#",".###."],
       '0':[".###.","#...#","#..##","#.#.#","##..#","#...#",".###."]
     };
     let dots=[], GRID=[], W=0, H=0, cell=10;
@@ -944,7 +1054,7 @@
     }
     function pointerPos(t){
       if(mouse.active && performance.now()-mouse.last < 2500) return {x:mouse.x, y:mouse.y};
-      const t2 = t*0.001;
+      const t2 = t*0.001; // idle: a virtual pointer stirs the pixels on its own
       return { x: W/2 + Math.cos(t2*0.7)*W*0.33, y: H/2 + Math.sin(t2*1.1)*H*0.28 };
     }
     function drawStatic(){
@@ -959,7 +1069,7 @@
       ctx.fillStyle='rgba(245,237,235,.05)';
       GRID.forEach(g=>ctx.fillRect(g.x-.75,g.y-.75,1.5,1.5));
       const p = pointerPos(t);
-      const scanX = -cell*2 + ((t % 5200)/5200)*(W+cell*4);
+      const scanX = -cell*2 + ((t % 5200)/5200)*(W+cell*4); // slow refresh sweep
       for(const d of dots){
         d.vx += (d.hx-d.x)*0.085; d.vy += (d.hy-d.y)*0.085;
         const dx=d.x-p.x, dy=d.y-p.y, dist=Math.hypot(dx,dy), R=cell*4.5;
